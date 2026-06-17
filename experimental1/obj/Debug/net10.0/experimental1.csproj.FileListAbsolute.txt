@@ -1,0 +1,14 @@
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.AssemblyInfoInputs.cache
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.AssemblyInfo.cs
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.csproj.CoreCompileInputs.cache
+C:\Users\JAIRO\Documents\Proyectos\experimental1\bin\Debug\net10.0\experimental1.exe
+C:\Users\JAIRO\Documents\Proyectos\experimental1\bin\Debug\net10.0\experimental1.deps.json
+C:\Users\JAIRO\Documents\Proyectos\experimental1\bin\Debug\net10.0\experimental1.runtimeconfig.json
+C:\Users\JAIRO\Documents\Proyectos\experimental1\bin\Debug\net10.0\experimental1.dll
+C:\Users\JAIRO\Documents\Proyectos\experimental1\bin\Debug\net10.0\experimental1.pdb
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.dll
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\refint\experimental1.dll
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.pdb
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\experimental1.genruntimeconfig.cache
+C:\Users\JAIRO\Documents\Proyectos\experimental1\obj\Debug\net10.0\ref\experimental1.dll
